@@ -9,3 +9,4 @@ title: Feast Unlocked
 Recipes, meal planning, pantry and shopping lists that work on your device, with no account required.
 
 - [Privacy Policy](privacy/)
+- [Delete your account](delete-account/)
