@@ -54,7 +54,7 @@ Our server runs on **Supabase** (database and sign-in service), which processes 
 ## Keeping and deleting your data
 
 - **On your device:** uninstalling the app or clearing its data removes it. When signing out you can also remove synced data from the device.
-- **On our server:** your synced data is kept while you have an account. To delete your account and all of its server data, email us at **[support@feastunlocked.com](mailto:support@feastunlocked.com)** from your account's email address. We will delete it within 30 days and confirm by email.
+- **On our server:** your synced data is kept while you have an account. To delete your account and all of its server data, use **Settings → Account & sync → Delete account…** in the app: it is deleted immediately. Or email us at **[support@feastunlocked.com](mailto:support@feastunlocked.com)** from your account's email address; we will delete it within 30 days and confirm by email. See [Delete your account](https://feastunlocked.github.io/delete-account/).
 
 ## Children
 
